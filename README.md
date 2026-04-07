@@ -66,9 +66,6 @@ What is the latest news in AI?
 
 ## 3. Deploy to Foundry
 
-Set environment values in local configuration:
-
-![From founry portal](./image.png)
 
 ```
 AZURE_AI_PROJECT_ENDPOINT= ENTER_YOUR_ENDPOINT
